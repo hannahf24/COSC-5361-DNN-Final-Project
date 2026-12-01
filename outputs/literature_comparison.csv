@@ -1,0 +1,6 @@
+model,accuracy,f1_macro,train_time_s,test_inference_s,hardware
+Baseline FNN,0.6856386338240296,0.47273208305454073,651.4304151999968,0.49355236666451674,CPU
+Autoencoder + Classifier,0.6984404605742603,0.481569366547235,743.741941500004,0.32367093333353597,CPU
+Same arch no pretrain,0.7007967740368265,0.4782530209413987,357.66731370000343,0.3145522333312935,CPU
+Jouhari et al. (2024) - chi2 + CNN-BiLSTM,0.9709,0.9727,440.1,2.1,standard PC (unspecified)
+Zhang et al. (2025) - TrailGate Transformer-BiGRU,0.7865,,,,not reported
